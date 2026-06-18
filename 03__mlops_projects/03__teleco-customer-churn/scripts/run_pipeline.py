@@ -159,7 +159,8 @@ def main(args):
             sk_model=model,
             artifact_path="model",
             input_example=X_train.iloc[:5],
-            registered_model_name="telco-churn-model"
+            registered_model_name="telco-churn-model",
+            skops_trusted_types=["xgboost.core.Booster", "xgboost.sklearn.XGBClassifier"]
         )
 
         print("✅ Model logged & registered")
