@@ -154,19 +154,4 @@ This is a learning repository. Feel free to:
 - Improve documentation and add more examples
 - Experiment with different algorithms and datasets
 
----
-
-## 📝 License
-
-[Add license information if applicable]
-
----
-
-## 📧 Contact
-
-[Add contact information if applicable]
-
----
-
-**Last Updated**: June 2026
 
