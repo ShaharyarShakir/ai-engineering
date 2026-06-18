@@ -39,7 +39,7 @@ ai-engineering/
 │
 ├── 03__mlops_projects/           # Production ML systems
 │   ├── 01__youtube-sentiment-analysis/
-│   │   ├── notebooks/            # EDA & experimentation notebooks
+│   │   ├── notebooks/            # EDA & experimentation notebooks using marimo
 │   │   ├── src/                  # ML pipeline source code
 │   │   ├── fastapi-app/          # Model serving API
 │   │   ├── yt-sentiment-chrome-plugin-frontend/  # Browser extension
