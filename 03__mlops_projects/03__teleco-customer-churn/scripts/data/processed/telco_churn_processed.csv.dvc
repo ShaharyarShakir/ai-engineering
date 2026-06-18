@@ -1,0 +1,5 @@
+outs:
+- md5: 6fbc99e572fdbfcecc5bc15a80769932
+  size: 1054254
+  hash: md5
+  path: telco_churn_processed.csv
