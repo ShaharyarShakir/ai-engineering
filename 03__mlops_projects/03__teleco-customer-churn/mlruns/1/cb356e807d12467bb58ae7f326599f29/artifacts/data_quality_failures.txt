@@ -1,5 +1,0 @@
-gender
-Dependents
-PhoneService
-Partner
-tenure
