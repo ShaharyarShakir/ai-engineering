@@ -1,0 +1,22 @@
+# lima vm config 
+vmType: "qemu"
+os: "Linux"
+arch: "x86_64"
+images:
+   - location: "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img"
+cpus: 6
+memory: "6GiB"
+mounts:
+  - location: "~/01__git_repos/ai-engineering/"
+    mountPoint: "/home/shaharyar/ai"
+    writable: true
+    virtiofs:
+      queueSize: 1024
+ssh:
+  forwardAgent: true
+provision:
+  - mode: system
+    script: |
+      apt-get update
+      apt install -y build-essential git curl wget unzip
+
