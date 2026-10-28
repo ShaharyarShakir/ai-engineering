@@ -3,7 +3,9 @@
   "packages": [
     "uv@latest",
     "act@latest",
-    "kubectl@latest"
+    "kubectl@latest",
+    "fnm@latest",
+    "mise@latest"
   ],
   "shell": {
     "init_hook": [
